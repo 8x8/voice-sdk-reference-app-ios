@@ -24,8 +24,6 @@
 		63718049249D532F00298741 /* Prephirences in Frameworks */ = {isa = PBXBuildFile; productRef = 63718048249D532F00298741 /* Prephirences */; };
 		6371804C249D539F00298741 /* KeychainSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 6371804B249D539F00298741 /* KeychainSwift */; };
 		6371804F249D53CA00298741 /* MBProgressHUD in Frameworks */ = {isa = PBXBuildFile; productRef = 6371804E249D53CA00298741 /* MBProgressHUD */; };
-		63B8680E24CF749A00F46816 /* Wavecell.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 63B8680C24CF746C00F46816 /* Wavecell.xcframework */; };
-		63B8680F24CF749A00F46816 /* Wavecell.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 63B8680C24CF746C00F46816 /* Wavecell.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		63C500E824B38427004F5A7B /* CallConnectingViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 63C500E624B38427004F5A7B /* CallConnectingViewController.xib */; };
 		63C500EB24B3842F004F5A7B /* CallSessionViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 63C500E924B3842F004F5A7B /* CallSessionViewController.xib */; };
 		63C500EE24B3843C004F5A7B /* CallFailedViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 63C500EC24B3843C004F5A7B /* CallFailedViewController.xib */; };
@@ -139,6 +137,7 @@
 		63DDC57229C8F3FC00ABE1DA /* NetworkApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63DDC57129C8F3FC00ABE1DA /* NetworkApiClient.swift */; };
 		63DDC57529C8F4EF00ABE1DA /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 63DDC57429C8F4EF00ABE1DA /* Alamofire */; };
 		63DDC57629C8F98F00ABE1DA /* RemoteTokenProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63DDC55A29C8BE4800ABE1DA /* RemoteTokenProvider.swift */; };
+		6D428A31300544ED00E8C44D /* Wavecell in Frameworks */ = {isa = PBXBuildFile; productRef = 6D428A30300544ED00E8C44D /* Wavecell */; };
 		6DF9BDA62A5C7A1F004F9734 /* WavecellClient+AudioSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF9BDA52A5C7A1F004F9734 /* WavecellClient+AudioSession.swift */; };
 /* End PBXBuildFile section */
 
@@ -149,7 +148,6 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				63B8680F24CF749A00F46816 /* Wavecell.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -180,7 +178,6 @@
 		63718036249D3EC600298741 /* Rubik-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Rubik-Bold.ttf"; sourceTree = "<group>"; };
 		63718037249D3EC600298741 /* Rubik-BlackItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Rubik-BlackItalic.ttf"; sourceTree = "<group>"; };
 		63718038249D3EC600298741 /* Rubik-MediumItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Rubik-MediumItalic.ttf"; sourceTree = "<group>"; };
-		63B8680C24CF746C00F46816 /* Wavecell.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Wavecell.xcframework; path = SampleApp/Frameworks/Wavecell.xcframework; sourceTree = "<group>"; };
 		63C500E724B38427004F5A7B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/CallConnectingViewController.xib; sourceTree = "<group>"; };
 		63C500EA24B3842F004F5A7B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/CallSessionViewController.xib; sourceTree = "<group>"; };
 		63C500ED24B3843C004F5A7B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/CallFailedViewController.xib; sourceTree = "<group>"; };
@@ -299,8 +296,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6D428A31300544ED00E8C44D /* Wavecell in Frameworks */,
 				63DDC57529C8F4EF00ABE1DA /* Alamofire in Frameworks */,
-				63B8680E24CF749A00F46816 /* Wavecell.xcframework in Frameworks */,
 				6371804F249D53CA00298741 /* MBProgressHUD in Frameworks */,
 				63718049249D532F00298741 /* Prephirences in Frameworks */,
 				63718046249D52EF00298741 /* FileKit in Frameworks */,
@@ -429,7 +426,6 @@
 				63718029249D3AD000298741 /* Scripts */,
 				63CDC5EA247F125900906735 /* SampleApp */,
 				63CDC5E9247F125900906735 /* Products */,
-				63CDC608247F197C00906735 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -448,14 +444,6 @@
 				6371801D249D38F800298741 /* Resources */,
 			);
 			path = SampleApp;
-			sourceTree = "<group>";
-		};
-		63CDC608247F197C00906735 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				63B8680C24CF746C00F46816 /* Wavecell.xcframework */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		63D0870024AE4EC500A2F367 /* Extensions */ = {
@@ -751,7 +739,6 @@
 				63CDC5E5247F125900906735 /* Frameworks */,
 				63CDC5E6247F125900906735 /* Resources */,
 				63CDC603247F155200906735 /* Embed Frameworks */,
-				63B3350A24D4B0060040242D /* Code Sign Embedded Frameworks */,
 			);
 			buildRules = (
 			);
@@ -767,6 +754,7 @@
 				63DDC56129C8C33B00ABE1DA /* JWTDecode */,
 				63DDC56529C8C7CC00ABE1DA /* Popovers */,
 				63DDC57429C8F4EF00ABE1DA /* Alamofire */,
+				6D428A30300544ED00E8C44D /* Wavecell */,
 			);
 			productName = SampleApp;
 			productReference = 63CDC5E8247F125900906735 /* SampleApp.app */;
@@ -805,6 +793,7 @@
 				63DDC56029C8C33B00ABE1DA /* XCRemoteSwiftPackageReference "JWTDecode" */,
 				63DDC56429C8C7CC00ABE1DA /* XCRemoteSwiftPackageReference "Popovers" */,
 				63DDC57329C8F4EF00ABE1DA /* XCRemoteSwiftPackageReference "Alamofire" */,
+				6D428A2F300544ED00E8C44D /* XCRemoteSwiftPackageReference "voice-sdk-releases-ios" */,
 			);
 			productRefGroup = 63CDC5E9247F125900906735 /* Products */;
 			projectDirPath = "";
@@ -886,26 +875,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/bash;
 			shellScript = "./scripts/lint/swift-lint.sh \"$LINT_FOLDER_LIST\"\n";
-			showEnvVarsInLog = 0;
-		};
-		63B3350A24D4B0060040242D /* Code Sign Embedded Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			name = "Code Sign Embedded Frameworks";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/bash;
-			shellScript = "if [[ \"$PLATFORM_NAME\" != \"iphonesimulator\" ]]; then\n    ./scripts/strip/strip.sh >/dev/null\nfi\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -1345,6 +1314,14 @@
 				version = 5.6.4;
 			};
 		};
+		6D428A2F300544ED00E8C44D /* XCRemoteSwiftPackageReference "voice-sdk-releases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:8x8/voice-sdk-releases-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.3.4;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -1387,6 +1364,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 63DDC57329C8F4EF00ABE1DA /* XCRemoteSwiftPackageReference "Alamofire" */;
 			productName = Alamofire;
+		};
+		6D428A30300544ED00E8C44D /* Wavecell */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6D428A2F300544ED00E8C44D /* XCRemoteSwiftPackageReference "voice-sdk-releases-ios" */;
+			productName = Wavecell;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

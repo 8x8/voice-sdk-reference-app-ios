@@ -2,25 +2,24 @@
 
 ### Prerequisite
 
-* Xcode 14.2 (or later)
+* Xcode 26.5 (or later)
 * iOS 15.5 (or later)
 
 Please make sure you have the following tools installed with `brew`:
 
 * `brew install swiftlint`
 
-The project has an external dependency on ***Wavecell.xcframework***:
+The project depends on the Voice SDK, which is distributed as a **Swift Package**:
 
-* https://github.com/8x8/voice-sdk-releases-ios/releases
+* https://github.com/8x8/voice-sdk-releases-ios
 
-Download  and unzip framework to:
-
-* `SampleApp/Frameworks`
+The package is already declared in **SampleApp.xcodeproj**, so Xcode resolves and downloads it automatically on first build — no manual framework download required.
 
 ### Xcode IDE
 
 1. Open **SampleApp.xcodeproj** in Xcode
-2. Build & Run
+2. Wait for Xcode to resolve Swift Package dependencies
+3. Build & Run
 
 **Note:** **SampleApp.xcodeproj** is configured with `xcconfig` files:
 

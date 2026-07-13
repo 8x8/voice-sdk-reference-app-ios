@@ -1,4 +1,5 @@
 {
+  "originHash" : "bcd0f28d3a99ef79305ca00ad92dd49c498f8c70ccdbf08f1d5134206e23e035",
   "pins" : [
     {
       "identity" : "alamofire",
@@ -71,7 +72,16 @@
         "revision" : "81b4792293972ec7541a941333e584ccc7976198",
         "version" : "5.1.0"
       }
+    },
+    {
+      "identity" : "voice-sdk-releases-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:8x8/voice-sdk-releases-ios.git",
+      "state" : {
+        "revision" : "e3ae9f3aba3e559e77bb26e807ff6c279dc42e45",
+        "version" : "0.3.4"
+      }
     }
   ],
-  "version" : 2
+  "version" : 3
 }
