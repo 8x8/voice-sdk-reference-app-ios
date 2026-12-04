@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: voice-sdk-reference-app-ios
+  description: "Sample app for 8x8 Voice SDK integration into iOS apps"
+  labels:
+    8x8.com/customer-impact: "false"
+  annotations:
+    github.com/project-slug: 8x8/voice-sdk-reference-app-ios
+spec:
+  type: service
+  lifecycle: non-production
+  owner: cpaas-rtc-voice
